@@ -85,7 +85,7 @@ selection_outliers <- which(fit$eps2_hat > 0.5)
 | `run_simulations.R` | Parallel PSOCK Monte Carlo suite: Study 1 (Normal, SLcn, DSLcn, and misspecified DE-$t$ across $n \in \{500, 1000, 2000\}$) and Study 2 (censoring rates $24.3\%, 43.0\%, 56.2\%$ and $\rho=0$ at $n=1000$), $R=250$ replications per cell, with per-cell `.rds` checkpointing. |
 | `resume_simulations.R` | Resumes incomplete Monte Carlo runs from existing `.rds` checkpoints without recomputing completed cells. |
 | `make_figures.R` | Generates publication-ready PDF figures (`fig_lambda_dcn.pdf`, `fig_sim_rmse.pdf`, `fig_realdata_outliers.pdf`) from saved `.rds` outputs. |
-| `manuscript/DSLcn_manuscript.tex` | Full LaTeX manuscript source. |
+
 
 ### Recommended Execution Order
 
