@@ -83,7 +83,7 @@ selection_outliers <- which(fit$eps2_hat > 0.5)
 | `verify_score_info.R` | Per-observation comparison of analytical scores against central finite-difference numerical derivatives and condition-number check of the empirical information matrix $\mathbf{I}_e(\hat{\boldsymbol{\theta}})$. |
 | `run_realdata.R` | Replicates the Mroz (1987) ($n=753$, including $B=199$ parallel parametric bootstrap LRT replicates) and unconstrained RAND HIE ($n=5574$) analyses. |
 | `run_rand_constrained.R` | Fits `SLcn`, `IDSLcn`, and `DSLcn` on RAND HIE under the majority-typical constraint ($\nu_{11}, \nu_{12} \le 0.5$) with analytical gradients. |
-| `verify_meps12_nhanes_clean.R` | Runs the 2012 MEPS (`GJRM.data::meps`, $n=10{,}638$) application under the majority-typical constraint, including $B=999$ parallel parametric bootstrap LRT replicates ($p_{\mathrm{boot}} = 0.0050$). |
+| `verify_meps12_nhanes_clean_999.R` | Runs the 2012 MEPS (`GJRM.data::meps`, $n=10{,}638$) application under the majority-typical constraint, including $B=999$ parallel parametric bootstrap LRT replicates ($p_{\mathrm{boot}} = 0.0050$). |
 | `run_simulations.R` | Parallel PSOCK Monte Carlo suite ($R=250$ replications per cell): Study 1 (Normal, SLcn, DSLcn, and misspecified DE-$t$ across $n \in \{500, 1000, 2000\}$) and Study 2 (censoring rates $24.3\%, 43.0\%, 56.2\%$ and $\rho=0$ at $n=1000$), with per-cell `.rds` checkpointing. |
 | `resume_simulations.R` | Resumes incomplete Monte Carlo runs from existing `.rds` checkpoints without recomputing finished cells. |
 | `make_figures.R` | Generates publication-ready PDF figures (`fig_lambda_dcn.pdf`, `fig_sim_rmse.pdf`, `fig_realdata_outliers.pdf`) from saved `.rds` outputs. |
