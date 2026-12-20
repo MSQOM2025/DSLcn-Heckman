@@ -159,4 +159,3 @@ If you use this code or refer to the methodology, please cite the repository and
 
 ## License
 
-This project is released under the MIT License.
